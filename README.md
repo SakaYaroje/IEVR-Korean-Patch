@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="이나즈마 일레븐 영웅들의 빅토리 로드 한글패치 2.0.0 출시!" width="100%">
+<img src="assets/banner-2.0.1.jpg" alt="이나즈마 일레븐 영웅들의 빅토리 로드 한글패치 2.0.1 업데이트!" width="100%">
 
 # ⚡ 빅토리 로드 한글패처 2.0 ⚡
 
@@ -10,11 +10,32 @@
 
 [![다운로드](https://img.shields.io/badge/⬇_지금_다운로드-FF5A1F?style=for-the-badge)](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/latest/download/IEVRKoreanPatcher2.exe) [![최신 버전](https://img.shields.io/github/v/release/SakaYaroje/IEVR-Korean-Patch?style=for-the-badge&label=최신%20버전&color=FFB800)](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/latest) ![지원 환경](https://img.shields.io/badge/Windows_64비트-Steam-1E6BFF?style=for-the-badge)
 
-변경점과 전체 파일: [한글패처 2.0.0 다운로드](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/tag/2.0.0)
+변경점과 전체 파일: [한글패처 2.0.1 다운로드](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/tag/2.0.1)
 
 </div>
 
 ---
+
+## 🛠️ 2.0.1에서 고친 것
+
+**메뉴 글자가 깨지거나 엉뚱하게 나오던 문제를 고쳤습니다.** 2.0.0과 베타 22에서 생긴 문제입니다.
+
+| 어디가 | 이렇게 보였고 | 이제 이렇게 |
+|---|---|---|
+| ⚽ **팀 빌드** | `ji_icon_build03] 키즈나` | **키즈나** |
+| 🏟️ **캐주얼 매치** | `ji_icon_vroad01] 캐주얼 매치` | **캐주얼 매치** |
+| 🔍 **깨진 글자** | `��장한다.` · `��얼 매치` | **만들기** · **찾기** |
+| 🔀 **다른 글자로 바뀐 곳** | `스타디움` · `T 8` · `리어` | **대전** · **우승** · **나가기** |
+
+- 필살·카운터·러프 플레이·정의, 업적, 소환, 최적 장비 등 같은 원인의 메뉴 글자 **51개**를 모두 바로잡았습니다.
+- 이벤트 대사 2곳에서 `버려진 빈 캔` 앞에 잘못 들어간 괄호를 지웠습니다.
+- 한국어 글자 파일 전체를 검사해 같은 문제가 더 없는 것을 확인했습니다.
+
+> [!IMPORTANT]
+> **2.0.0을 쓰고 있었다면 새 패처로 `패치 적용`을 한 번 더 눌러 주세요.** 패처만 바꾸면 게임 속 글자는 그대로입니다.
+> 바뀐 자료(약 1.2GB)는 자동으로 다시 받습니다.
+
+제보해 주신 분께 감사드립니다! 🙌
 
 ## ⚽ 설치, 3단계면 끝
 
@@ -49,8 +70,7 @@
 
 | 지금 버전 | 할 일 |
 |---|---|
-| **베타 22** | 새 패처로 바꾸기만 하면 됩니다. 다시 적용하지 않아도 됩니다. |
-| **베타 21 이하** | 새 패처에서 **패치 적용**을 한 번 더 누르세요. |
+| **2.0.0 · 베타** | 새 패처에서 **패치 적용**을 한 번 더 누르세요. |
 | **1.x** | Steam에서 **게임 파일 무결성 검사**로 순정 상태를 만든 뒤 적용하세요. |
 
 ## 🧤 막혔을 때
