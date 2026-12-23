@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-2.0.2.jpg" alt="이나즈마 일레븐 영웅들의 빅토리 로드 한글패치 2.0.2 업데이트!" width="100%">
+<img src="assets/banner-2.0.4.jpg" alt="이나즈마 일레븐 영웅들의 빅토리 로드 한글패치 2.0.4 업데이트!" width="100%">
 
 # ⚡ 빅토리 로드 한글패처 2.0 ⚡
 
@@ -10,39 +10,27 @@
 
 [![다운로드](https://img.shields.io/badge/⬇_지금_다운로드-FF5A1F?style=for-the-badge)](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/latest/download/IEVRKoreanPatcher2.exe) [![최신 버전](https://img.shields.io/github/v/release/SakaYaroje/IEVR-Korean-Patch?style=for-the-badge&label=최신%20버전&color=FFB800)](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/latest) ![지원 환경](https://img.shields.io/badge/Windows_64비트-Steam-1E6BFF?style=for-the-badge)
 
-변경점과 전체 파일: [한글패처 2.0.2 다운로드](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/tag/2.0.2)
+변경점과 전체 파일은 여기에서 확인하세요. [한글패처 2.0.4 다운로드](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/tag/2.0.4)
 
 </div>
 
 ---
 
-## 🛠️ 2.0.2에서 고친 것
-
-**상점에서 토큰 아이콘이 하얀 네모로 나오던 문제를 고쳤습니다.** 베타 때부터 있던 문제입니다.
-
-| 무엇이 | 이렇게 보였고 | 이제 이렇게 |
-|---|---|---|
-| 🪙 **상점의 토큰** | ⬜ 하얀 네모 | **원래 토큰 그림** |
-| 📒 **특훈 노트 · 책 · 부적** | 한글 그림 | **한글 그림 그대로** |
-
-- 책과 부적 아이콘에도 같은 문제가 생기지 않도록 함께 손봤습니다.
-- 실제 게임에서 토큰과 한글 표지가 같이 나오는 것을 확인했습니다.
-
-> [!NOTE]
-> 패치를 적용한 상태에서는 게임 언어를 바꿔도 이 아이템 그림 몇 장이 한글로 나옵니다.
-
-<details>
-<summary><b>2.0.1에서 고친 것도 들어 있습니다</b></summary>
-
-- `ji_icon_build03] 키즈나`처럼 깨지거나 다른 글자로 나오던 메뉴 글자 **51개**
-- 이벤트 대사 2곳에서 `버려진 빈 캔` 앞에 잘못 들어간 괄호
-</details>
+## 🛠️ 2.0.4에서 달라진 점
 
 > [!IMPORTANT]
-> **2.0.1 이하를 쓰고 있었다면 새 패처로 `패치 적용`을 한 번 더 눌러 주세요.** 패처만 바꾸면 게임 속 그림은 그대로입니다.
-> 바뀐 자료(약 1.2GB)는 자동으로 다시 받습니다.
+> **기존 2.0 패처를 쓰고 있다면 게임을 끄고 새 패처에서 ‘패치 적용’을 한 번 더 눌러 주세요.**
+> 새 한국어 자료는 약 1.2GB입니다. 2.0.2에서 바로 업데이트할 수 있습니다.
 
-제보해 주신 분께 감사드립니다! 🙌
+- **체험판 엔드카드**에 빠져 있던 한국어 글꼴 설정을 복구했습니다. 문구 세 개에 필요한 한글이 모두 글꼴에 들어 있는지 확인했습니다. 실제 게임 화면은 아직 확인하지 못했습니다.
+- **패치를 다시 적용할 때** 설치된 패치 파일의 내용을 다시 검사합니다. 파일 크기와 수정 시간이 그대로인 손상도 감지해 교체합니다.
+- **오프라인 설치**가 쉬워졌습니다. 저장된 자료가 없으면 패처가 실행 파일 옆의 Data ZIP을 먼저 확인합니다.
+- 게임 업데이트 뒤 만든 수동 설치 ZIP의 안내문에 변경된 파일 수와 사라진 파일 수를 따로 표시합니다.
+
+[2.0.3](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/tag/2.0.3)의 부분 적용 표시 개선과 재적용 준비 시간 단축도 포함했습니다.
+
+> [!NOTE]
+> 한국어 패치를 적용하면 게임 언어를 바꿔도 일부 아이템 그림에 한글이 표시됩니다.
 
 ## ⚽ 설치, 3단계면 끝
 
@@ -77,7 +65,7 @@
 
 | 지금 버전 | 할 일 |
 |---|---|
-| **2.0.1 · 2.0.0 · 베타** | 새 패처에서 **패치 적용**을 한 번 더 누르세요. |
+| **2.0.0 ~ 2.0.3 · 베타** | 새 패처에서 **패치 적용**을 한 번 더 누르세요. |
 | **1.x** | Steam에서 **게임 파일 무결성 검사**로 순정 상태를 만든 뒤 적용하세요. |
 
 ## 🧤 막혔을 때
@@ -85,7 +73,7 @@
 <details>
 <summary><b>자료 다운로드가 실패해요</b></summary>
 
-패처에서 **브라우저에서 패치 자료 받기**를 누르고, 받은 ZIP을 **압축을 풀지 말고** `받은 ZIP 선택`으로 여세요.
+[Data ZIP](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/download/patch-data-2.0-27aa2ace20d0/IEVR-KO20-Data-27aa2ace20d0.zip)을 받아 **압축을 풀지 말고** 패처의 **받은 ZIP 선택**으로 여세요. 처음 설치할 때는 파일 이름을 그대로 두고 패처 EXE와 같은 폴더에 넣어도 됩니다.
 </details>
 
 <details>
@@ -104,7 +92,7 @@
 <details>
 <summary><b>패처 없이 직접 설치하고 싶어요</b></summary>
 
-[배포 페이지](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/latest) 아래쪽의 수동 설치 ZIP을 사용하세요. 안내에 적힌 Steam 빌드의 순정 게임에만 쓸 수 있습니다.
+[수동 설치 ZIP](https://github.com/SakaYaroje/IEVR-Korean-Patch/releases/download/patch-data-2.0-27aa2ace20d0/IEVR-Korean-Patch-2.0.4-steam-27068877-manual.zip)은 Steam 빌드 27068877의 순정 게임 전용입니다. 게임을 종료하고 원래의 `data/cpk_list.cfg.bin`을 백업한 뒤 ZIP을 `nie.exe`가 있는 폴더에 푸세요. 다른 빌드이거나 이미 패치한 게임에는 패처를 사용하세요.
 </details>
 
 <details>
